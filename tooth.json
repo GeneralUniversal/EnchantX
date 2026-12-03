@@ -8,7 +8,8 @@
     "description": "A native plugin that enhances enchantment functionality."
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "magic"
     ],
     "avatar_url": "https://avatars.githubusercontent.com/u/110138748?s=40&v=4"
   },
